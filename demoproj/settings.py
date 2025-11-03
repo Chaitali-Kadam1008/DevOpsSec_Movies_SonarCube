@@ -25,7 +25,7 @@ SECRET_KEY = '7pie#&h(8dgi&&x#=&=ifoikh9rwb(-bd=n06gpxc4!pl$_e!1'
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ['6a433bbc97a948e48135a7ba61668473.vfs.cloud9.us-east-1.amazonaws.com']
+ALLOWED_HOSTS = ['6a433bbc97a948e48135a7ba61668473.vfs.cloud9.us-east-1.amazonaws.com','us-east-1.eba-zhgmm9px.us-east-1.elasticbeanstalk.com']
 
 
 # Application definition
@@ -120,3 +120,4 @@ USE_TZ = True
 # https://docs.djangoproject.com/en/2.1/howto/static-files/
 
 STATIC_URL = '/static/'
+LOGIN_REDIRECT_URL = '/'
